@@ -1130,7 +1130,7 @@ A generate DIY procedure of ScSmOP contains 4 steps:
 3.  Generate custom configuration file.
 4.  Decide experiment type and replace default configuration file with custom configuration file when run `scsmop.sh`.
 
-![DIY-procedure](images/overall-procedure.png)
+![DIY-procedure](images/overall-procedure.png){: height="100em" width="100em"}
 
 **Edit configuration file**
 
