@@ -1,4 +1,4 @@
-## Output of ScSmOP
+# Output of ScSmOP
 
 There are four directories storing the processed files by ScSmOP:
 
@@ -22,9 +22,9 @@ There are four directories storing the processed files by ScSmOP:
     - Statistic table
     - Statistic plot if have
 
-### File format explanation
+## File format explanation
 
-#### Resulting FASTQs
+### Resulting FASTQs
 There were three possible kinds of output FASTQs: DNA, RNA, NDNR, each kinds of FASTQs have *n* read corresponding to the input FASTQs from Read 1 to Read 4.
 - DNA FASTQs: Reads sorted to DNA based on identified barcode.
 - RNA FASTQs: Reads sorted to RNA based on identified barcode.
@@ -60,7 +60,7 @@ The name is separated to 3 fields with `|||`:
 |2<sup>nd<sup>|Identified barcode|Barcodes are separated with `|`, each barcode can be name or "Barcode type":"Corresponding barcode in whitelist"; if no corresponding White barcode, "NOT_FOUND" is write.|
 |3<sup>rd<sup>|Identifier|Identifiers are separated with `|`, each identifier is specified with "Type"_"ID", the "ID" of each identifier is independent.
 
-#### Barcoding statistics
+### Barcoding statistics
 
 ```
     *** $ head BarcodeIdentification_statistic.txt ***
@@ -80,7 +80,7 @@ The first several lines specifies the unique group count in the processed librar
 
 The next lines specifies the read count of each barcode permutation in the processed library, the read count should be modified to recover real situation according to [Barcode identification algothrim](#barcode-identification).
 
-#### Genomic material statistics
+### Genomic material statistics
 
 ```
     *** $ head stat ***
@@ -97,7 +97,7 @@ The next lines specifies the read count of each barcode permutation in the proce
 ```
 
 Reads sorted to DNA, RNA or NDNR and fully barcoded count in each categories.
-#### IDB files
+### IDB files
 Please refer to the supplementary note of the paper for detailed IDB value.
 
 ```
@@ -109,14 +109,14 @@ Please refer to the supplementary note of the paper for detailed IDB value.
     125833218       5075147 1
 ```
 
-#### Result of Read alignment
+### Result of Read alignment
 |File name|Description|Appear in|
 |---|---|---|
 |LIB_DNA.bam|DNA alignment|ChIA-Drop, SPRITE, rdSPRITE, scATAC-seq|
 |LIB.Barcoded.Aligned.out.bam|Fully barcoded DNA alignment|scSPRITE|
 |LIBAligned.sortedByCoord.out.bam|Fully barcode RNA alignment|scRNA-seq, Spatial-RNA-seq, rdSPRITE|
 |LIBSignal.Unique.str1.out.bg; LIBSignal.Unique.str2.out.bg|RNA Coverage|scRNA-seq, Spatial-RNA-seq, rdSPRITE|
-#### Filtered alignment
+### Filtered alignment
 Alignments are filtered to retain uniquely mapped reads.
 |File name|Filter with samtools|Description|Appear in|
 |---|---|---|---|
@@ -127,7 +127,7 @@ Alignments are filtered to retain uniquely mapped reads.
 |LIB.Barcoded.UniqAlign.DNA.bam|-F 2304 -q 30|Uniquely aligned DNA with full set of barcode|rdSPRITE,SPRITE|
 |LIB.Barcoded.UniqAlign.RNA.bam|-q 255|Uniquely aligned RNA with full set of barcode|rdSPRITE|
 |LIB_P2S.bam|-|One alignment for one read with barcode and UMI information stored in bam field: CB and UR respectively|scATAC-seq, scATAC-seq in scARC-seq|
-#### cluster and RDP.cluster
+### cluster and RDP.cluster
 
 ```
     *** $ head rdSPRITE.DNA.cluster ***
@@ -176,9 +176,9 @@ Alignments are filtered to retain uniquely mapped reads.
     COMPLEX_8196    2   chr2    157832187   157832245   chr2    157883432   157883582   InfoA   InfoA   InfoB   InfoB
 ```
 
-#### Merged cluster
+### Merged cluster
 **Merged_cluster.txt** stores the information of merged fragments in ChIA-Drop with [***inline BED format***](#cluster-and-rdpcluster).
-#### Qualified fragments in scATAC-seq
+### Qualified fragments in scATAC-seq
 [**LIB.Qualified.bed**](#qualified-fragments-in-scatac-seq) converted the [***inline BED format***](#cluster-and-rdpcluster) RDP.cluster to bed format that the columns corresponding with: Fragment chromosome | start | end | Cell ID | Duplicate time. 
 
 ```
@@ -233,7 +233,7 @@ Alignments are filtered to retain uniquely mapped reads.
     chr1    778240  779288  CELL_341        2
 ```
 
-#### SubGEM
+### SubGEM
 **SubGEM** is generated for ChIA-Drop type data with [***inline BED format***](#cluster-and-rdpcluster), complexes are splited into subGEMs by chromosome. 
 
 ```
@@ -249,7 +249,7 @@ Alignments are filtered to retain uniquely mapped reads.
     COMPLEX_4098-3  2   chrX    9123872     9124094     chrX    17155881    17156108
 ```
 
-#### rgn file
+### rgn file
 **rgn file** is generated for visualized by ChIA-View with one line one fragment, the forth line in the **.rgn** files is the unique ID of the fragment.
 
 ```
@@ -272,7 +272,7 @@ Alignments are filtered to retain uniquely mapped reads.
     chr2R   12027465        12027974        COMPLEX_4098-0-2-1
 ```
 
-#### raw_matrix
+### raw_matrix
 There were at least three files under the directory. Showing the result for all the barcodes. The name of the directory do not necessarily named as raw_matrix, it can be raw for scRNA-seq related pipeline under Solo.out/Gene/.
 |File name|Description|Experiment|
 |---|---|---|
@@ -352,7 +352,7 @@ Detailed information about MatrixMarket([English](https://math.nist.gov/MatrixMa
     CELL_664
 ```
 
-#### filtered_matrix
+### filtered_matrix
 There were at least three files under the directory. Showing the result filtered for real cells. The name of the directory do not necessarily named as raw_matrix, it can be raw for scRNA-seq related pipeline under Solo.out/Gene/.
 |File name|Description|Experiment|
 |---|---|---|

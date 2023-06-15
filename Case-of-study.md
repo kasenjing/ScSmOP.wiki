@@ -34,7 +34,7 @@ We prepared 8 dataset from different types of single-cell single-molecule omics.
 
 -----
 
-## 1 10× Genomics (V3) Single Cell Gene Expression
+# 1 10× Genomics (V3) Single Cell Gene Expression
 
 **Project description**
 
@@ -123,7 +123,7 @@ There were 3 types of reads: ***Read 1***, containing ***16 bp cell barcode*** (
 
 -----
 
-## 2 ChIA-Drop
+# 2 ChIA-Drop
 
 **Project description**
 
@@ -228,7 +228,7 @@ There were 2 types of reads: ***Read 1***, containing ***16 bp complex barcode**
 
 ```
 
-## 3 SPRITE
+# 3 SPRITE
 
 **Project description**
 
@@ -330,7 +330,7 @@ There were 2 types of reads: ***Read 1***, containing ***8 bp tag DPM*** from it
 
 -----
 
-## 4 RNA-DNA SPRITE
+# 4 RNA-DNA SPRITE
 
 **Project description**
 
@@ -461,7 +461,7 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
 
 -----
 
-## 5 scSPRITE
+# 5 scSPRITE
 
 **Project description**
 
@@ -563,7 +563,7 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
     F > 15   14,686 
 ```
 
-## 6 10× Genomics (V1) Single Cell ATAC
+# 6 10× Genomics (V1) Single Cell ATAC
 
 **Project description**
 
@@ -650,7 +650,7 @@ There were 3 types of reads: ***Read 1***, containing ***50 bp genomic fragments
     Cell_count  484 
 ```
 
-## 7 Chromium Single Cell Multiome ATAC + Gene Expression
+# 7 Chromium Single Cell Multiome ATAC + Gene Expression
 
 **Project description**
 
@@ -771,7 +771,7 @@ There were 5 types of reads:
     Median_UMI_per_cell  1,591 
 ```
 
-## 8 Visum Spatial Gene Expression
+# 8 Visum Spatial Gene Expression
 
 **Project description**
 
@@ -862,7 +862,7 @@ There were 2 types of reads: ***Read 1***, containing ***16 bp spatial barcode**
     Median UMI per Spot 3,411
 ```
 
-## 9 10× Genomics (V3) Single Cell Gene Expression (parallel with universc)
+# 9 10× Genomics (V3) Single Cell Gene Expression (parallel with universc)
 
 **Project description**
 
@@ -946,7 +946,7 @@ There were 2 types of reads: ***Read 1***, containing ***16 bp cell barcode*** (
     Median_UMI_per_cell 29
 ```
 
-## 10 Drop-seq (parallel with universc)
+# 10 Drop-seq (parallel with universc)
 
 **Project description**
 
@@ -1026,7 +1026,7 @@ There were 2 types of reads: Read 1, containing 12 bp cell barcode (chromium bar
     Median_UMI_per_cell 40
 ```
 
-## 11 DIY
+# 11 DIY
 
 **Project description**
 
@@ -1238,6 +1238,6 @@ This is still a scRNA-seq library require UMI deduplication and gene annotation,
     Median_UMI_per_cell 3
 ```
 
-## 12 More complicated DIY
+# 12 More complicated DIY
 
 Refer to the paper method.
