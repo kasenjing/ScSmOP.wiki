@@ -1071,7 +1071,7 @@ The reference genome we selected is ***hg38***, and library name set to ***SHG02
 
 ---
 
-[Read structure](images/read-structure.png)
+![Read structure](images/read-structure.png)
 
 ```
     (ScSmOP) :~/SHG023$ ls
@@ -1226,6 +1226,6 @@ This is still a scRNA-seq library require UMI deduplication and gene annotation,
     Median_UMI_per_cell 3
 ```
 
-## More complicated DIY
+## 12 More complicated DIY
 
 Refer to the paper method.
