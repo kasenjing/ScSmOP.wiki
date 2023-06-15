@@ -1226,6 +1226,6 @@ This is still a scRNA-seq library require UMI deduplication and gene annotation,
     Median_UMI_per_cell 3
 ```
 
-### More complicated DIY
+## More complicated DIY
 
 Refer to the paper method.
