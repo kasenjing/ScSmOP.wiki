@@ -1,7 +1,3 @@
-
-## Case of study
-
-------
 We prepared 8 dataset from different types of single-cell single-molecule omics.
 
 <!-- |scRNA-seq|10× Genomics (v3) Single Cell Gene Expression|Human PBMC 1k|https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_1k_v3/pbmc_1k_v3_fastqs.tar|Taking line 1| -->
