@@ -55,7 +55,7 @@ The reference genome we selected is ***hg38***, and library name set to ***PBMC_
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
+    ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
 ```
 
 **Make directory for the project**
@@ -91,7 +91,7 @@ There were 3 types of reads: ***Read 1***, containing ***16 bp cell barcode*** (
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/scRNA_PBMC5K/5k_pbmc_v3_fastqs$ ~/ScSmOP/scsmop.sh scsmop.sh -t scrna_10x_v3 -n PBMC_5k -1 5k_pbmc_v3_S1_L001_R1_001.fastq.gz,5k_pbmc_v3_S1_L002_R1_001.fastq.gz,5k_pbmc_v3_S1_L003_R1_001.fastq.gz,5k_pbmc_v3_S1_L004_R1_001.fastq.gz -2 5k_pbmc_v3_S1_L001_R2_001.fastq.gz,5k_pbmc_v3_S1_L002_R2_001.fastq.gz,5k_pbmc_v3_S1_L003_R2_001.fastq.gz,5k_pbmc_v3_S1_L004_R2_001.fastq.gz -r ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10
+    (ScSmOP) :~/scRNA_PBMC5K/5k_pbmc_v3_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n PBMC_5k -1 5k_pbmc_v3_S1_L001_R1_001.fastq.gz,5k_pbmc_v3_S1_L002_R1_001.fastq.gz,5k_pbmc_v3_S1_L003_R1_001.fastq.gz,5k_pbmc_v3_S1_L004_R1_001.fastq.gz -2 5k_pbmc_v3_S1_L001_R2_001.fastq.gz,5k_pbmc_v3_S1_L002_R2_001.fastq.gz,5k_pbmc_v3_S1_L003_R2_001.fastq.gz,5k_pbmc_v3_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10
 ```
 
 **Check finish**
@@ -144,7 +144,7 @@ The reference genome selected is ***dm3***, and library name set to ***CHDP***.
 **Suppose bwa index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/bwa_dm3_index/
+    ~/RefGenome/bwa_dm3_index/
 ```
 
 **Make directory for the project**
@@ -177,7 +177,7 @@ There were 2 types of reads: ***Read 1***, containing ***16 bp complex barcode**
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/CHDP$ ~/ScSmOP/scsmop.sh scsmop.sh -t chiadrop -n CHDP -1 SRR7722051_1.fastq.gz -2 SRR7722051_2.fastq.gz -b ~/RefGenome/bwa_dm3_index/dm3.fa -s ~/ScSmOP/ChromSize/dm3.size.txt -@ 10
+    (ScSmOP) :~/CHDP$ ~/ScSmOP/scsmop.sh -t chiadrop -n CHDP -1 SRR7722051_1.fastq.gz -2 SRR7722051_2.fastq.gz -b ~/RefGenome/bwa_dm3_index/dm3.fa -s ~/ScSmOP/ChromSize/dm3.size.txt -@ 10
 ```
 
 **Check finish**
@@ -249,7 +249,7 @@ The reference genome we selected is ***hg38***, and library name set to ***SPRIT
 **Suppose BWA index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/bwa_hg38_index/
+    ~/RefGenome/bwa_hg38_index/
 ```
 
 **Make directory for the project**
@@ -281,7 +281,7 @@ There were 2 types of reads: ***Read 1***, containing ***8 bp tag DPM*** from it
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/SPRITE$ ~/ScSmOP/scsmop.sh scsmop.sh -t sprite -n SPRITE -1 SRR7216005_1.fastq.gz -2 SRR7216005_2.fastq.gz -b ~/RefGenome/bwa_hg38_index/hg38.fa -@ 10
+    (ScSmOP) :~/SPRITE$ ~/ScSmOP/scsmop.sh -t sprite -n SPRITE -1 SRR7216005_1.fastq.gz -2 SRR7216005_2.fastq.gz -b ~/RefGenome/bwa_hg38_index/hg38.fa -@ 10
 ```
 
 **Check finish**
@@ -292,6 +292,8 @@ There were 2 types of reads: ***Read 1***, containing ***8 bp tag DPM*** from it
     BarcodeIdentification.done 
     02.ReadAlign
     SequenceAlignment.done
+    03.GroupAndRefine
+    GroupAndRefinement.done
     04.QualityAssess
     QualityAssessment.done
 ```
@@ -336,7 +338,7 @@ There were 2 types of reads: ***Read 1***, containing ***8 bp tag DPM*** from it
 
 This library is prepared from mESC cells with RNA-DNA SPRITE. GSM4579992 SRR11892191
 
-The reference genome we selected is ***mm10***, and library name set to ***rdSPRITE***.
+The reference genome we selected is ***mm9***, and library name set to ***rdSPRITE***.
 
 **Suppose ScSmOP has been installed**
 *If following elements are not available, please install by referencing ScSmOP Github Readme. <https://github.com/ZhengmzLab/ScSmOP>*
@@ -351,13 +353,13 @@ The reference genome we selected is ***mm10***, and library name set to ***rdSPR
 **Suppose BWA index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/bwa_mm10_index/
+    ~/RefGenome/bwa_mm9_index/
 ```
 
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/refdata-gex-mm10-2020-A-STAR/
+    ~/RefGenome/refdata-gex-mm9-2020-A-STAR/
 ```
 
 **Make directory for the project**
@@ -390,7 +392,7 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/rdSPRITE$ ~/ScSmOP/scsmop.sh -t rdsprite -n rdSPRITE -1 SRR11892191_1.fastq.gz -2 SRR11892191_2.fastq.gz -b ~/RefGenome/bwa_mm10_index/mm10.fa -r ~/ScSmOP/RefGenome/refdata-gex-mm10-2020-A-STAR/ -@ 10
+    (ScSmOP) :~/rdSPRITE$ ~/ScSmOP/scsmop.sh -t rdsprite -n rdSPRITE -1 SRR11892191_1.fastq.gz -2 SRR11892191_2.fastq.gz -b ~/RefGenome/bwa_mm9_index/mm9.fa -r ~/RefGenome/refdata-gex-mm9-2020-A-STAR/ -@ 10
 ```
 
 **Check finish**
@@ -401,6 +403,8 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
     BarcodeIdentification.done 
     02.ReadAlign
     SequenceAlignment.done
+    03.GroupAndRefine
+    GroupAndRefinement.done
     04.QualityAssess
     QualityAssessment.done
 ```
@@ -467,7 +471,7 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
 
 This library is prepared from mESC cells with scSPRITE. GSM4669508 SRR12212044 taking the first 10,000,000 reads.
 
-The reference genome we selected is ***mm10***, and library name set to ***scSPRITE***.
+The reference genome we selected is ***mm9***, and library name set to ***scSPRITE***.
 
 **Suppose ScSmOP has been installed**
 *If following elements are not available, please install by referencing ScSmOP Github Readme. <https://github.com/ZhengmzLab/ScSmOP>*
@@ -482,7 +486,7 @@ The reference genome we selected is ***mm10***, and library name set to ***scSPR
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
+    ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
 ```
 
 **Make directory for the project**
@@ -515,7 +519,7 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/scSPRITE$ ~/ScSmOP/scsmop.sh -t rdsprite -n scSPRITE -1 SRR12212044_1.fastq.gz -2 SRR12212044_2.fastq.gz -b ~/RefGenome/bwa_mm10_index/mm10.fa -@ 10
+    (ScSmOP) :~/scSPRITE$ ~/ScSmOP/scsmop.sh -t rdsprite -n scSPRITE -1 SRR12212044_1.fastq.gz -2 SRR12212044_2.fastq.gz -b ~/RefGenome/bwa_mm9_index/mm9.fa -@ 10
 ```
 
 **Check finish**
@@ -526,6 +530,8 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
     BarcodeIdentification.done 
     02.ReadAlign
     SequenceAlignment.done
+    03.GroupAndRefine
+    GroupAndRefinement.done
     04.QualityAssess
     QualityAssessment.done
 ```
@@ -540,27 +546,28 @@ There were 2 types of reads: ***Read 1***, containing ***150 bp genomic fragment
     Fully_barcode_rate  49.3%
     Cell_count_at_fastq   12,753 
     Complex_count_at_fastq   1,318,183 
-    Uniquely_mapped_reads   4,136,559 
-    Total_fragments   4,136,559 
-    Duplicated_fragments   463,435 
+    Uniquely_mapped_reads   4,132,307 
+    Total_fragments   4,132,307 
+    Duplicated_fragments   461,112 
     Duplication_rate  11.2%
-    Total_qualified_fragment   1,182,359 
-    F = 1   1,010,982 
-    F = 2   79,009 
-    F = 3   26,661 
-    F = 4   14,361 
-    F = 5   9,277 
-    F = 6   6,316 
-    F = 7   4,751 
-    F = 8   3,708 
-    F = 9   2,924 
-    F = 10   2,395 
-    F = 11   1,952 
-    F = 12   1,617 
-    F = 13   1,421 
-    F = 14   1,204 
-    F = 15   1,095 
-    F > 15   14,686 
+    Total_qualified_complex   1,181,033 
+    F = 1   1,009,839 
+    F = 2   78,925 
+    F = 3   26,538 
+    F = 4   14,417 
+    F = 5   9,233 
+    F = 6   6,328 
+    F = 7   4,737 
+    F = 8   3,722 
+    F = 9   2,911 
+    F = 10   2,420 
+    F = 11   1,942 
+    F = 12   1,611 
+    F = 13   1,411 
+    F = 14   1,201 
+    F = 15   1,099 
+    F > 15   14,699 
+
 ```
 
 # 6 10× Genomics (V1) Single Cell ATAC
@@ -584,7 +591,7 @@ The reference genome we selected is ***hg38***, and library name set to ***PBMC*
 **Suppose BWA index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/bwa_hg38_index/
+    ~/RefGenome/bwa_hg38_index/
 ```
 
 **Make directory for the project**
@@ -618,7 +625,7 @@ There were 3 types of reads: ***Read 1***, containing ***50 bp genomic fragments
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/PBMC/atac_pbmc_500_nextgem_fastqs$ ~/ScSmOP/scsmop.sh -t scatac_10x_v1 -n PBMC -1 atac_pbmc_500_nextgem_S1_L001_R1_001.fastq.gz,atac_pbmc_500_nextgem_S1_L002_R1_001.fastq.gz -2 atac_pbmc_500_nextgem_S1_L001_R2_001.fastq.gz,atac_pbmc_500_nextgem_S1_L002_R2_001.fastq.gz -3 atac_pbmc_500_nextgem_S1_L001_R3_001.fastq.gz,atac_pbmc_500_nextgem_S1_L002_R3_001.fastq.gz -b ~/ScSmOP/RefGenome/bwa_hg38_index/ -s ~/ScSmOP/ChromSize/hg38.size.txt -@ 10
+    (ScSmOP) :~/PBMC/atac_pbmc_500_nextgem_fastqs$ ~/ScSmOP/scsmop.sh -t scatac_10x_v1 -n PBMC -1 atac_pbmc_500_nextgem_S1_L001_R1_001.fastq.gz,atac_pbmc_500_nextgem_S1_L002_R1_001.fastq.gz -2 atac_pbmc_500_nextgem_S1_L001_R2_001.fastq.gz,atac_pbmc_500_nextgem_S1_L002_R2_001.fastq.gz -3 atac_pbmc_500_nextgem_S1_L001_R3_001.fastq.gz,atac_pbmc_500_nextgem_S1_L002_R3_001.fastq.gz -b ~/RefGenome/bwa_hg38_index/hg38.fa -s ~/ScSmOP/ChromSize/hg38.size.txt -@ 10
 ```
 
 **Check finish**
@@ -629,6 +636,8 @@ There were 3 types of reads: ***Read 1***, containing ***50 bp genomic fragments
     BarcodeIdentification.done 
     02.ReadAlign
     SequenceAlignment.done
+    03.GroupAndRefine
+    GroupAndRefinement.done
     04.QualityAssess
     QualityAssessment.done
 ```
@@ -638,16 +647,17 @@ There were 3 types of reads: ***Read 1***, containing ***50 bp genomic fragments
 ```
     (ScSmOP) :~/PBMC/atac_pbmc_500_nextgem_fastqs$ cd 04.QualityAssess
     (ScSmOP) :~/PBMC/atac_pbmc_500_nextgem_fastqs/04.QualityAssess$ cat PBMC_final_stat.tsv
-    Total_read_pairs  33,535,381 
-    Read_pairs_with_full_barcodes  32,892,355 
-    Fully_barcode_rate 98.1%
-    Cell_count_at_fastq  249,760 
-    Total_fragments  30,210,509 
-    Duplicated_fragments  19,198,093 
-    Duplication_rate 63.5%
-    Fragments_overlap_peak  8,202,080 
-    Peak_count  68,106 
-    Cell_count  484 
+    Total_read_pairs	 33,535,381 
+    Read_pairs_with_full_barcodes	 32,892,355 
+    Fully_barcode_rate	98.1%
+    Cell_count_at_fastq	 249,760 
+    Total_fragments	 30,210,513 
+    Duplicated_fragments	 19,198,087 
+    Duplication_rate	63.5%
+    Fragments_overlap_peak	 8,202,392 
+    Peak_count	 68,121 
+    Cell_count	 484 
+
 ```
 
 # 7 Chromium Single Cell Multiome ATAC + Gene Expression
@@ -675,13 +685,13 @@ The reference genome we selected is ***hg38***, and library name set to ***PBMC*
 **Suppose BWA index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/bwa_hg38_index/
+    ~/RefGenome/bwa_hg38_index/
 ```
 
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
+    ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
 ```
 
 **Make directory for the project**
@@ -702,24 +712,30 @@ The reference genome we selected is ***hg38***, and library name set to ***PBMC*
     (ScSmOP) :~/PBMC_ARC/pbmc_unsorted_3k_fastqs$ 
 ```
 
-There were 5 types of reads: 
+There were 5 types of reads:
 
-***ATAC***: ***Read 1***, containing ***50 bp genomic fragments*** from its first base pair; ***Read 2***, containing ***16 bp cell barcode*** from its first base pair; ***Read 3*** contain ***49 bp genomic fragments*** from its first base pair. Genomic fragments need to be aligned to reference genome. 
+***ATAC***: ***Read 1***, containing ***50 bp genomic fragments*** from its first base pair; ***Read 2***, containing ***16 bp cell barcode*** from its first base pair; ***Read 3*** contain ***49 bp genomic fragments*** from its first base pair. Genomic fragments need to be aligned to reference genome.
 
 ***RNA***: There were 2 types of reads: ***Read 1***, containing ***16 bp cell barcode*** (chromium barcode) from its first base pair, followed by a ***12 bp UMI***; ***Read 2***, containing ***91 bp transcript*** which need to be aligned to reference genome.
 
 ```
     (ScSmOP) :~/PBMC_ARC/pbmc_unsorted_3k_fastqs$ ls atac
-    pbmc_unsorted_3k_S3_L001_R1_001.fastq.gz pbmc_unsorted_3k_S3_L001_R2_001.fastq.gz
-    pbmc_unsorted_3k_S3_L001_R3_001.fastq.gz
+    pbmc_unsorted_3k_S3_L001_I1_001.fastq.gz  pbmc_unsorted_3k_S3_L002_R2_001.fastq.gz  pbmc_unsorted_3k_S3_L004_I1_001.fastq.gz
+    pbmc_unsorted_3k_S3_L001_R1_001.fastq.gz  pbmc_unsorted_3k_S3_L002_R3_001.fastq.gz  pbmc_unsorted_3k_S3_L004_R1_001.fastq.gz
+    pbmc_unsorted_3k_S3_L001_R2_001.fastq.gz  pbmc_unsorted_3k_S3_L003_I1_001.fastq.gz  pbmc_unsorted_3k_S3_L004_R2_001.fastq.gz
+    pbmc_unsorted_3k_S3_L001_R3_001.fastq.gz  pbmc_unsorted_3k_S3_L003_R1_001.fastq.gz  pbmc_unsorted_3k_S3_L004_R3_001.fastq.gz
+    pbmc_unsorted_3k_S3_L002_I1_001.fastq.gz  pbmc_unsorted_3k_S3_L003_R2_001.fastq.gz
+    pbmc_unsorted_3k_S3_L002_R1_001.fastq.gz  pbmc_unsorted_3k_S3_L003_R3_001.fastq.gz
     (ScSmOP) :~/PBMC_ARC/pbmc_unsorted_3k_fastqs$ ls gex
-    pbmc_unsorted_3k_S3_L003_R1_001.fastq.gz pbmc_unsorted_3k_S3_L003_R2_001.fastq.gz
+    pbmc_unsorted_3k_S01_L003_I1_001.fastq.gz  pbmc_unsorted_3k_S01_L003_R2_001.fastq.gz  pbmc_unsorted_3k_S01_L004_R1_001.fastq.gz
+    pbmc_unsorted_3k_S01_L003_I2_001.fastq.gz  pbmc_unsorted_3k_S01_L004_I1_001.fastq.gz  pbmc_unsorted_3k_S01_L004_R2_001.fastq.gz
+    pbmc_unsorted_3k_S01_L003_R1_001.fastq.gz  pbmc_unsorted_3k_S01_L004_I2_001.fastq.gz
 ```
 
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/PBMC_ARC/pbmc_unsorted_3k_fastqs$ ~/ScSmOP/scsmop.sh -t scarc_10x_v1 -n PBMC -1 atac/pbmc_unsorted_3k_S3_L001_R1_001.fastq.gz -2 atac/pbmc_unsorted_3k_S3_L001_R2_001.fastq.gz -3 atac/pbmc_unsorted_3k_S3_L001_R3_001.fastq.gz -4 gex/pbmc_unsorted_3k_S3_L003_R1_001.fastq.gz -5 gex/pbmc_unsorted_3k_S3_L003_R2_001.fastq.gz -b ~/ScSmOP/RefGenome/bwa_hg38_index/ -r ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -s ~/ScSmOP/ChromSize/hg38.size.txt -@ 10
+    (ScSmOP) :~/PBMC_ARC/pbmc_unsorted_3k_fastqs$ ~/ScSmOP/scsmop.sh -t scarc_10x_v1 -1 atac/pbmc_unsorted_3k_S3_L001_R1_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L002_R1_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L003_R1_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L004_R1_001.fastq.gz -2 atac/pbmc_unsorted_3k_S3_L001_R2_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L002_R2_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L003_R2_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L004_R2_001.fastq.gz -3 atac/pbmc_unsorted_3k_S3_L001_R3_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L002_R3_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L003_R3_001.fastq.gz,atac/pbmc_unsorted_3k_S3_L004_R3_001.fastq.gz -4 gex/pbmc_unsorted_3k_S01_L003_R1_001.fastq.gz,gex/pbmc_unsorted_3k_S01_L004_R1_001.fastq.gz -5 gex/pbmc_unsorted_3k_S01_L003_R2_001.fastq.gz,gex/pbmc_unsorted_3k_S01_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -b ~/RefGenome/hg38/hg38.fa -s ~/ScSmOP-0.1.2/ChromSize/hg38.size.txt -@ 10
 ```
 
 **Check finish**
@@ -740,6 +756,8 @@ There were 5 types of reads:
     BarcodeIdentification.done 
     02.ReadAlign
     SequenceAlignment.done
+    03.GroupAndRefine
+    GroupAndRefinement.done
     04.QualityAssess
     QualityAssessment.done
 ```
@@ -796,7 +814,7 @@ The reference genome we selected is ***hg38***, and library name set to ***PBMC*
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
+    ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
 ```
 
 **Make directory for the project**
@@ -832,7 +850,7 @@ There were 2 types of reads: ***Read 1***, containing ***16 bp spatial barcode**
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh scsmop.sh -t scrna_10x_v3 -n Spatial -1 5k_pbmc_v3_S1_L001_R1_001.fastq.gz,5k_pbmc_v3_S1_L002_R1_001.fastq.gz,5k_pbmc_v3_S1_L003_R1_001.fastq.gz,5k_pbmc_v3_S1_L004_R1_001.fastq.gz -2 R2.fq -2 5k_pbmc_v3_S1_L001_R2_001.fastq.gz,5k_pbmc_v3_S1_L002_R2_001.fastq.gz,5k_pbmc_v3_S1_L003_R2_001.fastq.gz,5k_pbmc_v3_S1_L004_R2_001.fastq.gz -r ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10
+    (ScSmOP) :~/Spatial/Visium_Mouse_Olfactory_Bulb_fastqs$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n Spatial -1 5k_pbmc_v3_S1_L001_R1_001.fastq.gz,5k_pbmc_v3_S1_L002_R1_001.fastq.gz,5k_pbmc_v3_S1_L003_R1_001.fastq.gz,5k_pbmc_v3_S1_L004_R1_001.fastq.gz -2 R2.fq -2 5k_pbmc_v3_S1_L001_R2_001.fastq.gz,5k_pbmc_v3_S1_L002_R2_001.fastq.gz,5k_pbmc_v3_S1_L003_R2_001.fastq.gz,5k_pbmc_v3_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10
 ```
 
 **Check finish**
@@ -883,7 +901,7 @@ The reference genome we selected is ***tinyref***, and library name set to ***PB
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/tinyrefcellrange3/
+    ~/RefGenome/tinyrefcellrange3/
 ```
 
 **Make directory for the project**
@@ -916,7 +934,7 @@ There were 2 types of reads: ***Read 1***, containing ***16 bp cell barcode*** (
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/PBMC_test$ ~/ScSmOP/scsmop.sh scsmop.sh -t scrna_10x_v3 -n PBMC_test -1 tinygex_S1_L001_R1_001.fastq.gz,tinygex_S1_L002_R1_001.fastq.gz -2 tinygex_S1_L001_R2_001.fastq.gz,tinygex_S1_L002_R2_001.fastq.gz -r ~/ScSmOP/RefGenome/tinyrefcellrange3/ -@ 10
+    (ScSmOP) :~/PBMC_test$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n PBMC_test -1 tinygex_S1_L001_R1_001.fastq.gz,tinygex_S1_L002_R1_001.fastq.gz -2 tinygex_S1_L001_R2_001.fastq.gz,tinygex_S1_L002_R2_001.fastq.gz -r ~/RefGenome/tinyrefcellrange3/ -@ 10
 ```
 
 **Check finish**
@@ -967,7 +985,7 @@ The reference genome we selected is ***tinyref***, and library name set to ***Dr
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/tinyrefcellrange3/
+    ~/RefGenome/tinyrefcellrange3/
 ```
 
 **Make directory for the project**
@@ -985,7 +1003,7 @@ The reference genome we selected is ***tinyref***, and library name set to ***Dr
     # prepare the data as described at https://github.com/minoda-lab/universc/tree/master/test/shared/dropseq-test. 
 ```
 
-There were 2 types of reads: Read 1, containing 12 bp cell barcode (chromium barcode) from its first base pair, followed by a 8 bp UMI; Read 2, containing variable lenghth of base pair of transcript which need to be aligned to reference genome.
+There were 2 types of reads: ***Read 1***, containing ***12 bp cell barcode*** (chromium barcode) from its first base pair, followed by a ***8 bp UMI***; ***Read 2***, containing variable lenghth of base pair of ***transcript*** which need to be aligned to reference genome.
 
 ```
     (ScSmOP) :~/Dropseq$ ls
@@ -996,7 +1014,7 @@ There were 2 types of reads: Read 1, containing 12 bp cell barcode (chromium bar
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/Dropseq$ ~/ScSmOP/scsmop.sh scsmop.sh -t scrna_dropseq -n Dropseq -1 SRR1873277_Sample1_R1.fastq.gz -2 SRR1873277_Sample1_R2.fastq.gz -r ~/ScSmOP/RefGenome/tinyrefcellrange3/ -@ 10
+    (ScSmOP) :~/Dropseq$ ~/ScSmOP/scsmop.sh -t dropseq -n Dropseq -1 SRR1873277_Sample1_R1.fastq.gz -2 SRR1873277_Sample1_R2.fastq.gz -r ~/RefGenome/tinyrefcellrange3/ -@ 10
 ```
 
 **Check finish**
@@ -1047,7 +1065,7 @@ The reference genome we selected is ***hg38***, and library name set to ***SHG02
 **Suppose STAR index has been generated @**
 
 ```
-    ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
+    ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/
 ```
 
 **Make directory for the project**
@@ -1092,7 +1110,7 @@ The reference genome we selected is ***hg38***, and library name set to ***SHG02
 **Run pipeline `scsmop.sh`**
 
 ```
-    (ScSmOP) :~/SHG023$ ~/ScSmOP/scsmop.sh scsmop.sh -t scrna_10x_v3 -n SHG023 -1 SHG203_S1_L004_R1_001.fastq.gz -2 SHG203_S1_L004_R2_001.fastq.gz -r ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 -w ~/ScSmOP/BarcodeBucket/737K-arc-v1-scrna.txt
+    (ScSmOP) :~/SHG023$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n SHG023 -1 SHG203_S1_L004_R1_001.fastq.gz -2 SHG203_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 -w ~/ScSmOP/BarcodeBucket/737K-arc-v1-scrna.txt
 ```
 
 **Check finish**
@@ -1116,19 +1134,20 @@ The reference genome we selected is ***hg38***, and library name set to ***SHG02
     Read_pairs_with_full_barcodes 60926690
     Fully_barcode_rate 0.881891
     Cell_count_at_fastq  341342
-    Cell_count_estimated 4,712
-    Total_gene_detected 9,280
+    Cell_count_estimated 2702
+    Total_gene_detected 6207
     Mean_gene_per_cell 3
-    Median_UMI_per_cell 3
+    Median_UMI_per_cell 2
 ```
 
 <a id="type-2"> <big>***Type 2***</big> </a>
 
-A generate DIY procedure of ScSmOP contains 4 steps: 
-1.  Prepare FASTQ files.
-2.  Prepare barcode whitelist files.
-3.  Generate custom configuration file.
-4.  Decide experiment type and replace default configuration file with custom configuration file when run `scsmop.sh`.
+A generate DIY procedure of ScSmOP contains 4 steps:
+
+1. Prepare FASTQ files.
+2. Prepare barcode whitelist files.
+3. Generate custom configuration file.
+4. Decide experiment type and replace default configuration file with custom configuration file when run `scsmop.sh`.
 
 ![DIY-procedure](images/overall-procedure.png)
 
@@ -1148,24 +1167,11 @@ Example procedure of SHG023.
 
 ```
     {
-        "barcode chain" : [ {"B1-UMI-GENOMEA|1": "R1:1"}, {"GENOMEA|2": "R2:1"}],
-        "identifier" : [ {"CELL":"B1"} ],
+        "barcode chain" : [ {"BC-UMI": "R1:1"}, {"GENOMEA|2": "R2:1"}],
+        "identifier" : [ {"CELL":"BC"} ],
         "barcode type" :
         {
-            "GENOMEA|1":
-            {
-                "LENGTH": 88,
-                # skip polyT
-                "SPACE": 34
-            }
-            ,
-            "GENOMEA|2":
-            {
-                "LENGTH":150,
-                "SPACE":0
-            }
-            ,
-            "B1":
+            "BC":
             {
                 "DENSE": 1,
                 "SPACE":0,
@@ -1180,7 +1186,6 @@ Example procedure of SHG023.
                 "LAXITY": 0,
                 "LENGTH": "12",
                 "MISMATCH": 0,
-                # set to "" tell BARP this is a UMI.
                 "WHITE LIST":""
             }
         }
@@ -1208,7 +1213,7 @@ Example procedure of SHG023.
 This is still a scRNA-seq library require UMI deduplication and gene annotation, set `-t` to "scrna_10x_v3", set `-c` to .
 
 ```
-    (ScSmOP) :~/SHG023$ ~/ScSmOP/scsmop.sh scsmop.sh -t scrna_10x_v3 -n SHG023 -1 SHG203_S1_L004_R1_001.fastq.gz -2 SHG203_S1_L004_R2_001.fastq.gz -r ~/ScSmOP/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 -c SHG023_config.json
+    (ScSmOP) :~/SHG023$ ~/ScSmOP/scsmop.sh -t scrna_10x_v3 -n SHG023 -1 SHG203_S1_L004_R1_001.fastq.gz -2 SHG203_S1_L004_R2_001.fastq.gz -r ~/RefGenome/refdata-gex-GRCh38-2020-A-STAR/ -@ 10 -c SHG023_config.json
 ```
 
 **Check finish**
@@ -1232,10 +1237,10 @@ This is still a scRNA-seq library require UMI deduplication and gene annotation,
     Read_pairs_with_full_barcodes 60926690
     Fully_barcode_rate 0.881891
     Cell_count_at_fastq  341342
-    Cell_count_estimated 4,712
-    Total_gene_detected 9,280
+    Cell_count_estimated 2702
+    Total_gene_detected 6207
     Mean_gene_per_cell 3
-    Median_UMI_per_cell 3
+    Median_UMI_per_cell 2
 ```
 
 # 12 More complicated DIY
